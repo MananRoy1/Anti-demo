@@ -39,6 +39,7 @@ jobs:
 
     deploy:
         name: CD - Deploy to Vercel
+        needs: ci
         runs-on: ubuntu-latest
         if: github.event_name == 'push'
 
